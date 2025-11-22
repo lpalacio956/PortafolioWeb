@@ -1,0 +1,65 @@
+/* Fondo y texto general */
+body {
+  background-color: #181a1b;
+  color: #f1f1f1;
+}
+
+/* Tarjetas y secciones */
+.card {
+  background-color: #23272b !important;
+  border-radius: 1rem;
+  border: none;
+}
+
+/* Encabezado */
+header h1 {
+  color: #0dcaf0;
+}
+
+header p {
+  color: #b0b3b8;
+}
+
+/* Habilidades */
+.icon {
+  transition: transform 0.2s, color 0.2s;
+  cursor: pointer;
+}
+.icon:hover {
+  transform: scale(1.2);
+  color: #0dcaf0 !important;
+}
+
+/* Pie de página */
+.footer {
+  border-top: 1px solid #343a40;
+  background-color: #23272b !important;
+}
+
+.footer a {
+  color: #0dcaf0;
+  transition: color 0.2s;
+}
+.footer a:hover {
+  color: #66fcf1;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid #343a40;
+}
+
+/* Botón activo en navbar */
+.nav-link.active {
+  color: #0dcaf0 !important;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 8px;
+  background: #23272b;
+}
+::-webkit-scrollbar-thumb {
+  background: #0dcaf0;
+  border-radius: 4px;
+}

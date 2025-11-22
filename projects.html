@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | Portafolio Personal</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-dark text-light">
+  <!-- Menú superior -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Mi Portafolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Proyectos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado -->
+  <header class="container text-center py-5">
+    <h1 class="display-5 fw-bold">Mis Proyectos</h1>
+    <p class="lead">Aquí puedes ver algunos de los proyectos que he realizado.</p>
+  </header>
+
+  <!-- Lista de proyectos -->
+  <section class="container mb-5">
+    <div class="row justify-content-center align-items-stretch">
+      <!-- Proyecto 1 -->
+      <div class="col-md-4 mb-4 d-flex">
+        <div class="card p-3 shadow text-light h-100 w-100">
+          <h3 class="card-title">Proyecto Facturacion CRUD</h3>
+          <p class="card-text">Crud completo en un sistema de facturacion.</p>
+          <div class="mt-auto">
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#modalProyecto1">
+              <i class="fas fa-play"></i> Ver video
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Proyecto 2 -->
+      <div class="col-md-4 mb-4 d-flex">
+        <div class="card p-3 shadow text-light h-100 w-100">
+          <h3 class="card-title">Proyecto Facturacion por capas</h3>
+          <p class="card-text">Se divide la aplicación en grupos de tareas separadas por niveles de abstracción, como la capa de presentación, la lógica de negocio y la capa de acceso a datos.</p>
+          <div class="mt-auto">
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#modalProyecto2">
+              <i class="fas fa-play"></i> Ver video
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Proyecto 3 -->
+      <div class="col-md-4 mb-4 d-flex">
+        <div class="card p-3 shadow text-light h-100 w-100">
+          <h3 class="card-title">Proyecto Portafolio</h3>
+          <p class="card-text">Portafolio web.</p>
+          <div class="mt-auto">
+            <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#modalProyecto3">
+              <i class="fas fa-play"></i> Ver video
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modales de proyectos -->
+  <div class="modal fade" id="modalProyecto1" tabindex="-1" aria-labelledby="modalProyecto1Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="modalProyecto1Label">Proyecto Web 1</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/CANAsN29pig" title="Proyecto Facturacion CRUD" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalProyecto2" tabindex="-1" aria-labelledby="modalProyecto2Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="modalProyecto2Label">Proyecto Web 2</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://youtube.com/embed/FD0NdnfMSmo" title="Proyecto Web 2" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalProyecto3" tabindex="-1" aria-labelledby="modalProyecto3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="modalProyecto3Label">Proyecto Web 3</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Proyecto Web 3" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pie de página fijo -->
+  <footer class="footer py-4 bg-dark text-light border-top fixed-bottom">
+    <div class="container text-center">
+      <p>Contacto: l.palacio956@pascualbravo.edu.co</p>
+      <div>
+        <a href="https://github.com/lpalacio956" target="_blank"><i class="fab fa-github fa-lg mx-2"></i></a>
+        <a href="https://linkedin.com/in/tuusuario" target="_blank"><i class="fab fa-linkedin fa-lg mx-2"></i></a>
+        <a href="mailto:l.palacio956@pascualbravo.edu.co"><i class="fas fa-envelope fa-lg mx-2"></i></a>
+      </div>
+      <small class="d-block mt-2">&copy; 2025 Luis Santiago Palacio Dev</small>
+    </div>
+  </footer>
+
+  <!-- JS locales -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
